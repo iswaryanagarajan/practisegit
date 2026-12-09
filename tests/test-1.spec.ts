@@ -15,4 +15,5 @@ test('test', async ({ page }) => {
   await page.locator('[data-test="logout-sidebar-link"]').click();
   console.log("Check PR");
   console.log("Check PR2");
+  console.log("Checking checking checking");
 });
