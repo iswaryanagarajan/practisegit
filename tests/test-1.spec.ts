@@ -16,4 +16,5 @@ test('test', async ({ page }) => {
   console.log("Check PR");
   console.log("Check PR2");
   console.log("Checking checking checking");
+  console.log("Viewing the changes for practice");
 });
