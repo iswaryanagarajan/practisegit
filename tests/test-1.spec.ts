@@ -13,4 +13,6 @@ test('test', async ({ page }) => {
   await page.locator('[data-test="login-button"]').click();
   await page.getByRole('button', { name: 'Open Menu' }).click();
   await page.locator('[data-test="logout-sidebar-link"]').click();
+  console.log("Check PR");
+  console.log("Check PR2");
 });
