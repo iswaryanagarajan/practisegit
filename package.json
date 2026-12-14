@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "cicd",
+=======
+  "name": "login",
+>>>>>>> 6e3cbd0ff819f9b59375e010fa1a27caf775e3f3
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -11,5 +15,20 @@
   "devDependencies": {
     "@playwright/test": "^1.65.2",
     "@types/node": "^26.6.11"
+<<<<<<< HEAD
   }
+=======
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iswaryanagarajan/practisegit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/iswaryanagarajan/practisegit/issues"
+  },
+  "homepage": "https://github.com/iswaryanagarajan/practisegit#readme"
+>>>>>>> 6e3cbd0ff819f9b59375e010fa1a27caf775e3f3
 }

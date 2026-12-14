@@ -1,9 +1,12 @@
 import { defineConfig, devices } from '@playwright/test';
 
+<<<<<<< HEAD
 const isCI = Boolean(
   (globalThis as { process?: { env?: { CI?: string } } }).process?.env?.CI,
 );
 
+=======
+>>>>>>> 6e3cbd0ff819f9b59375e010fa1a27caf775e3f3
 /**
  * Read environment variables from file.
  * https://github.com/motdotla/dotenv
@@ -20,11 +23,19 @@ export default defineConfig({
   /* Run tests in files in parallel */
   fullyParallel: true,
   /* Fail the build on CI if you accidentally left test.only in the source code. */
+<<<<<<< HEAD
   forbidOnly: isCI,
   /* Retry on CI only */
   retries: isCI ? 1 : 0,
   /* Opt out of parallel tests on CI. */
   workers: isCI ? 1 : undefined,
+=======
+  forbidOnly: !!process.env.CI,
+  /* Retry on CI only */
+  retries: process.env.CI ? 2 : 0,
+  /* Opt out of parallel tests on CI. */
+  workers: process.env.CI ? 1 : undefined,
+>>>>>>> 6e3cbd0ff819f9b59375e010fa1a27caf775e3f3
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
   reporter: 'html',
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
@@ -33,10 +44,15 @@ export default defineConfig({
     // baseURL: 'http://localhost:3000',
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
+<<<<<<< HEAD
     trace: 'retain-on-failure',
     screenshot: 'only-on-failure',
     video: 'retain-on-failure',
     launchOptions: { slowMo: 1000 },
+=======
+    trace: 'on-first-retry',
+    headless: false,
+>>>>>>> 6e3cbd0ff819f9b59375e010fa1a27caf775e3f3
   },
 
   /* Configure projects for major browsers */
@@ -45,6 +61,7 @@ export default defineConfig({
       name: 'chromium',
       use: { ...devices['Desktop Chrome'] },
     },
+<<<<<<< HEAD
     // {
     //   name: 'firefox',
     //   use: { ...devices['Desktop Firefox'] },
@@ -54,6 +71,18 @@ export default defineConfig({
     //   use: { ...devices['Desktop Safari'] },
     // },
 
+=======
+
+    {
+      name: 'firefox',
+      use: { ...devices['Desktop Firefox'] },
+    },
+
+    {
+      name: 'webkit',
+      use: { ...devices['Desktop Safari'] },
+    },
+>>>>>>> 6e3cbd0ff819f9b59375e010fa1a27caf775e3f3
 
     /* Test against mobile viewports. */
     // {
@@ -80,6 +109,10 @@ export default defineConfig({
   // webServer: {
   //   command: 'npm run start',
   //   url: 'http://localhost:3000',
+<<<<<<< HEAD
   //   reuseExistingServer: !isCI,
+=======
+  //   reuseExistingServer: !process.env.CI,
+>>>>>>> 6e3cbd0ff819f9b59375e010fa1a27caf775e3f3
   // },
 });
