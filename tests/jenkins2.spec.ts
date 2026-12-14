@@ -14,3 +14,12 @@ await page.goto("https://www.google.com");
 console.log(await page.title());
 await expect(page).toHaveTitle("Google");
 })
+
+test("Test5", async({page})=>
+{
+console.log("Fifth test");
+await page.goto("https://www.google.com");
+console.log(await page.title());
+await expect(page).toHaveTitle("Google");
+}
+)
